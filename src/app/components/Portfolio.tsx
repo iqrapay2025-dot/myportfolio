@@ -23,6 +23,8 @@ const day1 = new URL("../../imports/Day 1.mp4", import.meta.url).href;
 const day2 = new URL("../../imports/day2.mp4", import.meta.url).href;
 const afriSouq = new URL("../../imports/AfriSouq Express.mp4", import.meta.url)
   .href;
+const royalCover = new URL("../../imports/ROYAL COVER.png", import.meta.url)
+  .href;
 
 interface PortfolioProps {
   isDark: boolean;
@@ -177,6 +179,19 @@ const projects = [
     icon: ExternalLink,
     href: "https://jayshair.vercel.app/",
     image: JaysHair as string,
+  },
+  {
+    id: 12,
+    title: "Royal Palm College",
+    category: "web" as Category,
+    label: "Web",
+    description:
+      "Modern educational website for Royal Palm College — clean layout, program listings, and admissions information.",
+    gradient: "linear-gradient(135deg, #1a0a1a 0%, #280f28 50%, #3a163a 100%)",
+    accentColor: "#F59E0B",
+    icon: ExternalLink,
+    href: "https://www.royalpalmcollege.com/",
+    image: royalCover as string,
   },
 ];
 
