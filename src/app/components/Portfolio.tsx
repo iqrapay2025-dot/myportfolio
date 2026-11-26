@@ -19,6 +19,7 @@ const JaysHair = new URL("../../imports/jays.png", import.meta.url).href;
 const brandingPoster = new URL("../../imports/Doorstep.png", import.meta.url)
   .href;
 const tahseen = new URL("../../imports/tahseen.png", import.meta.url).href;
+const aayahStudio = new URL("../../imports/aayah studio.JPG", import.meta.url).href;
 const day1 = new URL("../../imports/Day 1.mp4", import.meta.url).href;
 const day2 = new URL("../../imports/day2.mp4", import.meta.url).href;
 const afriSouq = new URL("../../imports/AfriSouq Express.mp4", import.meta.url)
@@ -192,6 +193,19 @@ const projects = [
     icon: ExternalLink,
     href: "https://www.royalpalmcollege.com/",
     image: royalCover as string,
+  },
+  {
+    id: 13,
+    title: "Aayah Studio",
+    category: "web" as Category,
+    label: "Web",
+    description:
+      "Read every surah with translation, tafsir and recitation, then turn any verses into captions and videos that are already in sync with the audio.",
+    gradient: "linear-gradient(135deg, #1a0a1a 0%, #280f28 50%, #3a163a 100%)",
+    accentColor: "#A855F7",
+    icon: ExternalLink,
+    href: "https://aayahstudio.vercel.app/",
+    image: aayahStudio as string,
   },
 ];
 
