@@ -20,6 +20,11 @@ const brandingPoster = new URL("../../imports/Doorstep.png", import.meta.url)
   .href;
 const tahseen = new URL("../../imports/tahseen.png", import.meta.url).href;
 const aayahStudio = new URL("../../imports/aayah studio.JPG", import.meta.url).href;
+const iftarLink = new URL("../../imports/iftarlink.png", import.meta.url).href;
+const turoobPastries = new URL(
+  "../../imports/turoob-pastries.png",
+  import.meta.url,
+).href;
 const day1 = new URL("../../imports/Day 1.mp4", import.meta.url).href;
 const day2 = new URL("../../imports/day2.mp4", import.meta.url).href;
 const afriSouq = new URL("../../imports/AfriSouq Express.mp4", import.meta.url)
@@ -206,6 +211,32 @@ const projects = [
     icon: ExternalLink,
     href: "https://aayahstudio.vercel.app/",
     image: aayahStudio as string,
+  },
+  {
+    id: 14,
+    title: "IftarLink",
+    category: "web" as Category,
+    label: "Web",
+    description:
+      "A mobile-first workspace for mosques to coordinate Ramadan iftar programmes, sponsorships, volunteers, and logistics.",
+    gradient: "linear-gradient(135deg, #082a20 0%, #0c4031 50%, #166044 100%)",
+    accentColor: "#B7F34A",
+    icon: ExternalLink,
+    href: "https://iftarlink.vercel.app/",
+    image: iftarLink as string,
+  },
+  {
+    id: 15,
+    title: "Turoob Pastries",
+    category: "web" as Category,
+    label: "Web",
+    description:
+      "A warm, playful bakery website for browsing pastries, pre-ordering weekend batches, and tracking orders.",
+    gradient: "linear-gradient(135deg, #fff5df 0%, #ffc900 50%, #d8272f 100%)",
+    accentColor: "#D8272F",
+    icon: ExternalLink,
+    href: "https://turoobpastries.vercel.app/",
+    image: turoobPastries as string,
   },
 ];
 
