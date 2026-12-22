@@ -20,6 +20,7 @@ const brandingPoster = new URL("../../imports/Doorstep.png", import.meta.url)
   .href;
 const tahseen = new URL("../../imports/tahseen.png", import.meta.url).href;
 const aayahStudio = new URL("../../imports/aayah studio.JPG", import.meta.url).href;
+const aayahPlay = new URL("../../imports/aayahplay.png", import.meta.url).href;
 const iftarLink = new URL("../../imports/iftarlink.png", import.meta.url).href;
 const turoobPastries = new URL(
   "../../imports/turoob-pastries.png",
@@ -237,6 +238,19 @@ const projects = [
     icon: ExternalLink,
     href: "https://turoobpastries.vercel.app/",
     image: turoobPastries as string,
+  },
+  {
+    id: 16,
+    title: "AayahPlay",
+    category: "web" as Category,
+    label: "Web",
+    description:
+      "An interactive live quiz platform for hosting and joining multiplayer learning games.",
+    gradient: "linear-gradient(135deg, #102858 0%, #1765d1 50%, #56a8f5 100%)",
+    accentColor: "#2675F5",
+    icon: ExternalLink,
+    href: "https://aayahplay.vercel.app/",
+    image: aayahPlay as string,
   },
 ];
 
